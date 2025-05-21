@@ -13,7 +13,7 @@ end
 Generally, `ULTIM_ANTE.num_to_blind(num)` returns `'Small'`, `'Big'` and `'Boss'` for values 1-3 of `num` respectively, and `num` otherwise.
 
 ## ULTIM_ANTE.blind_count
-This is a number that is used to determine how many blinds there will be once the blinds are reset. There is currently no support for changing the amount mid-ante, but it may be added later.
+This is a number that is used to determine how many blinds there will be once the blinds are reset. There is currently no easy way to change the amount mid-ante, but it may be added later.
 
 ## ULTIM_ANTE.get_new_blind
 This is a table of functions that return keys of blinds to place next ante.
